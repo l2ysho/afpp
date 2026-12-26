@@ -92,7 +92,7 @@
     "semantic-release": "26.0.2",
     "tsc-alias": "1.9.10",
     "tsx": "4.23.15",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "peerDependencies": {
     "@napi-rs/canvas": ">=1.0.2"
